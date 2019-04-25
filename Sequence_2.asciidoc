@@ -1,18 +1,18 @@
-ENCODAGE DES CARACTÈRES – COMPRESSION
+## ENCODAGE DES CARACTÈRES – COMPRESSION
 
-Pré-requis :
+# Pré-requis :
 – Représentation binaire sur 8 bits non signé;
 – Représentation hexadécimale.
 – Liste et … ?
 
-Initialisation de la séquence
+# Initialisation de la séquence
 	À la maison :
 La compression :
 – Recherche des domaines d’utilisation ;
 – Historique ;
 – Les techniques avec pertes ou sans pertes.
 
-Début de la séquence
+# Début de la séquence
 
 Mise en commun des recherches effectuées (perte ou non dans quel cas?), réalisation d’une frise.
 
@@ -26,6 +26,7 @@ programme + algo en python
 
 
 BRUNO
+
 Exécuter le programme avec un texte contenant des voyelles accentuées avec caractères spéciaux non existants en latin 1.
 – Pourquoi ça marche des fois ? Et pas d’autres ? Pourquoi des fois il y a 2 caractères au lieu d’un ?
 Intervention prof ou élève : principe de l’UTF-8.

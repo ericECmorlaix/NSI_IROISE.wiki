@@ -10,5 +10,5 @@ petit exposé sur les méthodes de codage trouvées et synthèse sous forme de c
 - Activité 2 : Problématique  : " Une machine doit faire un calcul élémentaire, comment automatiser cette opération ? "
 Nous sommes sous interpréteur python et nous voulons comprendre comment est réalisée l'opération suivante : 
 
-![Une belle addition Python](addition.png)
+![](./addition.png)![Une belle addition Python]
 

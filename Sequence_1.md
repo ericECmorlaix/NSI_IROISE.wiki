@@ -10,5 +10,9 @@ petit exposé sur les méthodes de codage trouvées et synthèse sous forme de c
 - Activité 2 : Problématique  : " Une machine doit faire un calcul élémentaire, comment automatiser cette opération ? "
 Nous sommes sous interpréteur python et nous voulons comprendre comment est réalisée l'opération suivante : 
 
-![exemple](addition.png)
+23 + 56 (le résultat affiché est 79)
+
+. Etude de la numération binaire, principe de la conversion d'un entier de la base 10 vers la base 2 en spécifiant les différentes étapes (soit les divisions successives, soit 
+
+
 

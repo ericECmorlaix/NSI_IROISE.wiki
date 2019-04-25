@@ -20,4 +20,3 @@ récupération du fichier compressé contenant le message de consigne suivant " 
 
 (4) Activité assistée par groupe : élaboration d'un script python 
 
-#  End 

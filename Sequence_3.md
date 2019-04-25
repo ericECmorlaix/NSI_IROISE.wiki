@@ -6,7 +6,7 @@ récupération du fichier compressé contenant le message de consigne suivant " 
 
 ### Décomposition des tâches à effectuer 🥇  
 - Lecture et décompression du fichier à partir d'une table de décodage fournie (1)
-- Calculer le résultat en décimal (2)
+- Réaliser l'opération demandée et donner le résultat en décimal (2)
 - Coder le résultat en mésopotamien pour l'affichage (3)
 
 ### Activités élèves suivant les tâches à effectuer 👍 

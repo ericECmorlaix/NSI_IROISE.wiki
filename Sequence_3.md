@@ -2,7 +2,7 @@
 
 ### Objectif :
 
-récupération du fichier compressé contenant le message de consigne suivant " Convertir le résultat de l'opération décimale suivante (23)^(_12) + (OC) pour l'afficher en écriture cunéiforme mésopotamienne " 
+récupération du fichier compressé contenant le message de consigne suivant " Effectuer l'opération hexadécimale suivante (OC) + (23) et afficher le résultat en écriture cunéiforme mésopotamienne " 
 
 ### Décomposition des tâches à effectuer 🥇  
 - Lecture et décompression du fichier à partir d'une table de décodage fournie (1)
@@ -13,7 +13,7 @@ récupération du fichier compressé contenant le message de consigne suivant " 
 
 ### Activités élèves suivant les tâches à effectuer 👍 
 
-(1) 
+(1) Activité débranchée : Utiliser la table de décodage fournie pour reconstituer le message (évaluation Huffman). 
 
 (2)
 

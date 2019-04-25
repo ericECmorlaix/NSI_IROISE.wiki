@@ -2,12 +2,11 @@
 
 ### Objectif :
 
-récupération du fichier compressé contenant le message de consigne suivant " Effectuer l'opération hexadécimale suivante (OC) + (23) et afficher le résultat en écriture cunéiforme mésopotamienne " 
+récupération du fichier compressé contenant le message de consigne suivant " Calculer (OC) + (23) l'afficher le résultat en mésopotamien " 
 
 ### Décomposition des tâches à effectuer 🥇  
 - Lecture et décompression du fichier à partir d'une table de décodage fournie (1)
-- Isoler les caractères correspondant à l'expression arithmétique  (2)
-- Convertir en valeur numérique (3)
+- Isoler les caractères correspondant à l'expression arithmétique, les convertir en valeur numérique (3)
 - Effectuer l'opération (4)
 - Coder le résultat en mésopotamien pour l'affichage (5)
 
@@ -15,7 +14,7 @@ récupération du fichier compressé contenant le message de consigne suivant " 
 
 (1) Activité débranchée : Utiliser la table de décodage fournie pour reconstituer le message (évaluation Huffman). 
 
-(2)
+(2) Activité débranchée : Isoler les caractères hexadécimaux du message et les convertir de manière à reconstituer les deux nombres décimaux de l'opération. 
 
 (3)
 

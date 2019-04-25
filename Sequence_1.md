@@ -8,3 +8,4 @@ exemples : [Un condensé de pratiques](http://maths.spip.ac-rouen.fr/IMG/pdf/sem
 petit exposé sur les méthodes de codage trouvées et synthèse sous forme de carte heuristique. Des compléments seront données le cas échéant.
 
 - Activité 2 : Problématique  : " Une machine doit faire un calcul élémentaire, comment automatiser cette opération ? "
+`<b>uio</b>`

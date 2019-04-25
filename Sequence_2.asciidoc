@@ -27,6 +27,7 @@ Mise en commun des recherches effectuées : réalisation d'une frise.
 Activité 1.1 : À partir d'un fichier texte, codé en ASCII, et en minuscule, créer un script python qui permette de mettre en majuscule la première lettre de chaque phrase.
 - Utilisation de la fonction "Capitalise() ;
 - Création d'une fonction réalisant la même fonction que "Capitalise()" après analyse de la table du code ASCII avec des spécifications (assert, pré et post conditions)
+
 # BRUNO
 Activité 1.2 :
 - Après vérification du code, utilisation d'un nouveau fichier texte contenant des voyelles accentuées, des caractères spéciaux non présents en Latin 1 : constatations d'anomalies -> Limitation, principe de l'UTF-8
@@ -43,6 +44,7 @@ Activité 1.2 :
 - Les techniques avec perte ou sans perte.
 
 # Déroulement
+
 Mise en commun des recherches effectuées : réalisation d'une frise, discussion autour des techniques.
 Activité 2.1 :
 - Activité débranchée - Les marmottes ont le sommeil léger (Voir fiche élèves IREM Grenoble).

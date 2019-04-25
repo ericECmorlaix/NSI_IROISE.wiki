@@ -1,65 +1,50 @@
-## ENCODAGE DES CARACTÈRES – COMPRESSION
+### ENCODAGE DES CARACTÈRES - COMPRESSION
+## Pré-requis :
+- Représentation binaire sur 8 bits non signé;
+- Représentation hexadécimale
+- Liste et boucle bornée
 
-# Pré-requis :
-– Représentation binaire sur 8 bits non signé;
-– Représentation hexadécimale.
-– Liste et … ?
+## Problématique de la séquence
+Comment représenter un texte en machine et minimiser son poids ?
 
-# Initialisation de la séquence
-	À la maison :
-La compression :
-– Recherche des domaines d’utilisation ;
-– Historique ;
-– Les techniques avec pertes ou sans pertes.
+## Objectifs
+- Identifier l'intérêt des différents systèmes d'encodage ;
+- Convertir un fichier texte dans différents formats d'encodage ;
+- Prototyper une fonction ;
+- Décrire les préconditions sur les arguments ;
+- Décrire des postconditions sur les résultats ;
+- Construire un tableau par compréhension ;
+- Décrire une des méthodes de compression la plus utilisée (HUFFMAN).
 
-# Début de la séquence
+## Partie 1 : Encodage
 
-Mise en commun des recherches effectuées (perte ou non dans quel cas?), réalisation d’une frise.
+# Initialisation de la partie 1 :
+- Historique de l'encodage des caractères à faire à la maison
 
-Étude comparative des différents encodages (ASCII, ISO latin1, UTF8)
+# Déroulement
+Mise en commun des recherches effectuées : réalisation d'une frise.
 
-ASCII
-programme + algo en python
-(spécification : assert, pré et post conditions)
-– récupération du chiffre à partir du code ASCII par soustraction ;
-– passage de majuscule en minuscule et inversement (à partir d’un texte sans voyelle accentuée, mettre une majuscule en début de chaque phrase) ; (utiliser Capitalize() et proposer une méthode que pourrait être utilisée par Capitalize.
-
-
+Activité 1.1 : À partir d'un fichier texte, codé en ASCII, et en minuscule, créer un script python qui permette de mettre en majuscule la première lettre de chaque phrase.
+- Utilisation de la fonction "Capitalise() ;
+- Création d'une fonction réalisant la même fonction que "Capitalise()" après analyse de la table du code ASCII avec des spécifications (assert, pré et post conditions)
 BRUNO
+Activité 1.2 :
+- Après vérification du code, utilisation d'un nouveau fichier texte contenant des voyelles accentuées, des caractères spéciaux non présents en Latin 1 : constatations d'anomalies -> Limitation, principe de l'UTF-8
+- Exercice : On fournit une chaîne de bits à décoder selon l'encodage UTF-8 et retrouver le message en passant par les étapes binaire -> hexadécimal ou décimal -> point de code
+- Vérification dans un éditeur hexadécimal.
+- Réaliser un programme utilisant des compréhension de liste pour automatiser ce travail.
 
-Exécuter le programme avec un texte contenant des voyelles accentuées avec caractères spéciaux non existants en latin 1.
-– Pourquoi ça marche des fois ? Et pas d’autres ? Pourquoi des fois il y a 2 caractères au lieu d’un ?
-Intervention prof ou élève : principe de l’UTF-8.
+## Partie 2 : Compression
 
-On fournit une chaîne de bit à décoder selon l’encodage UTF-8 et retrouver le message.
-Binaire → hexa → point de code
+# Initialisation de la partie 2 :
+- Recherche des domaines d'utilisation de la compression ;
+- Historique ;
+- Les techniques avec perte ou sans perte.
 
-Vérification du résultat dans un éditeur hexadécimal
-
-Réaliser un programme qui réalise ce travail (chr, ord)
-compréhension de listes
-[ord(x) for x in 'abc']
-[chr(x) for x in (97, 98, 99)]
-
-Comparons le poids des 2 fichiers
-
-CAMILLE
-
-Comment transférer l’information de manière optimale ? Propositions élèves
-
-Activité débranchée : http://www-irem.ujf-grenoble.fr/spip/spip.php?article146#marmottes
-
-
-Compression selon HUFFMAN
-
-– On repart d’un texte en UTF-8
-- tableau des fréquences
-- arbre binaire
-- résultat final : comparaison des poids de fichiers.
-
-Option : utilisation d’une implémentation python de l’algorithme d’Huffman
-
-
-
-
+# Déroulement
+Mise en commun des recherches effectuées : réalisation d'une frise, discussion autour des techniques.
+Activité 2.1 :
+- Activité débranchée - Les marmottes ont le sommeil léger (Voir fiche élèves IREM Grenoble).
+- On repart du dernier fichier texte UTF-8 : Création débranchée du tableau des fréquences, de l'arbre binaire 
+- Utilisation de l'implémentation python du code d'HUFFMAN et comparaison des poids des fichiers.
 

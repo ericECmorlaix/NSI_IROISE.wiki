@@ -8,7 +8,7 @@ récupération du fichier compressé contenant le message de consigne suivant " 
 - Lecture et décompression du fichier à partir d'une table de décodage fournie (1)
 - Réaliser l'opération demandée et donner le résultat en décimal (2)
 - Rechercher une solution pour coder le résultat en mésopotamien pour l'affichage (3)
-- Développer un script python permettant de coder la tâche précédente pour toute entrée n'excédant pas 2022
+- Développer un script python permettant de coder la tâche précédente pour toute entrée n'excédant pas 2022 (4)
 
 ### Activités élèves suivant les tâches à effectuer 👍 
 
@@ -18,6 +18,6 @@ récupération du fichier compressé contenant le message de consigne suivant " 
 
 (3) Activité débranchée ou assistée : à la discrétion de l'élève
 
-(5)
+(4) Activité assistée par groupe : élaboration d'un script python 
 
-# 
+#  End 

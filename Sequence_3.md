@@ -14,8 +14,13 @@ récupération du fichier compressé contenant le message de consigne suivant " 
 ### Activités élèves suivant les tâches à effectuer 👍 
 
 (1) 
+
 (2)
+
 (3)
+
 (4)
+
 (5)
+
 # 

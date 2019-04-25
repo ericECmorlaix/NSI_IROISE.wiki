@@ -11,11 +11,9 @@ récupération du fichier compressé contenant le message de consigne suivant " 
 
 ### Activités élèves suivant les tâches à effectuer 👍 
 
-(1) Activité débranchée : Utiliser la table de décodage fournie pour reconstituer le message (évaluation Huffman). 
+(1) Activité débranchée : Utiliser la table de décodage fournie pour reconstituer le message (évaluation Huffman et encodage). 
 
-(2) Activité débranchée : Isoler les caractères hexadécimaux du message et les convertir de manière à reconstituer les deux nombres décimaux de l'opération. 
-
-(3)
+(2) Activité débranchée : conversion et calcul (évaluation numération binaire)
 
 (4)
 

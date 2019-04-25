@@ -1,0 +1,64 @@
+ENCODAGE DES CARACTÈRES – COMPRESSION
+
+Pré-requis :
+– Représentation binaire sur 8 bits non signé;
+– Représentation hexadécimale.
+– Liste et … ?
+
+Initialisation de la séquence
+	À la maison :
+La compression :
+– Recherche des domaines d’utilisation ;
+– Historique ;
+– Les techniques avec pertes ou sans pertes.
+
+Début de la séquence
+
+Mise en commun des recherches effectuées (perte ou non dans quel cas?), réalisation d’une frise.
+
+Étude comparative des différents encodages (ASCII, ISO latin1, UTF8)
+
+ASCII
+programme + algo en python
+(spécification : assert, pré et post conditions)
+– récupération du chiffre à partir du code ASCII par soustraction ;
+– passage de majuscule en minuscule et inversement (à partir d’un texte sans voyelle accentuée, mettre une majuscule en début de chaque phrase) ; (utiliser Capitalize() et proposer une méthode que pourrait être utilisée par Capitalize.
+
+
+BRUNO
+Exécuter le programme avec un texte contenant des voyelles accentuées avec caractères spéciaux non existants en latin 1.
+– Pourquoi ça marche des fois ? Et pas d’autres ? Pourquoi des fois il y a 2 caractères au lieu d’un ?
+Intervention prof ou élève : principe de l’UTF-8.
+
+On fournit une chaîne de bit à décoder selon l’encodage UTF-8 et retrouver le message.
+Binaire → hexa → point de code
+
+Vérification du résultat dans un éditeur hexadécimal
+
+Réaliser un programme qui réalise ce travail (chr, ord)
+compréhension de listes
+[ord(x) for x in 'abc']
+[chr(x) for x in (97, 98, 99)]
+
+Comparons le poids des 2 fichiers
+
+CAMILLE
+
+Comment transférer l’information de manière optimale ? Propositions élèves
+
+Activité débranchée : http://www-irem.ujf-grenoble.fr/spip/spip.php?article146#marmottes
+
+
+Compression selon HUFFMAN
+
+– On repart d’un texte en UTF-8
+- tableau des fréquences
+- arbre binaire
+- résultat final : comparaison des poids de fichiers.
+
+Option : utilisation d’une implémentation python de l’algorithme d’Huffman
+
+
+
+
+

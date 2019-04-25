@@ -1,4 +1,4 @@
-Welcome to the NSI_IROISE wiki!
-Séquence 1
-Séquence 2
-Séquence 3
+# NSI_IROISE wiki!
+## - Séquence 1 : Numération
+## - Séquence 2 : Encodage des caractères, compression
+## - Séquence 3 : Décodage du massage et calcul

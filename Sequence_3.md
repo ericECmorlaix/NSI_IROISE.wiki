@@ -2,7 +2,7 @@
 
 ### Objectif :
 
-récupération du fichier compressé contenant le message de consigne suivant " Calculer (OC) + (23) l'afficher le résultat en mésopotamien " 
+récupération du fichier compressé contenant le message de consigne suivant " Calculer (OC) + (23) afficher le résultat en mésopotamien " 
 
 ### Décomposition des tâches à effectuer 🥇  
 - Lecture et décompression du fichier à partir d'une table de décodage fournie (1)

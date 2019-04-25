@@ -6,8 +6,7 @@ récupération du fichier compressé contenant le message de consigne suivant " 
 
 ### Décomposition des tâches à effectuer 🥇  
 - Lecture et décompression du fichier à partir d'une table de décodage fournie (1)
-- Isoler les caractères correspondant à l'expression arithmétique, les convertir en valeur numérique (3)
-- Effectuer l'opération (4)
+- Calculer le résultat en décimal (2)
 - Coder le résultat en mésopotamien pour l'affichage (5)
 
 ### Activités élèves suivant les tâches à effectuer 👍 

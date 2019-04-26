@@ -12,7 +12,10 @@ Nous sommes sous interpreteur python et nous voulons comprendre comment est réa
 
   * 23 + 56 (le résultat affiché est 79)
 
-  * Etude de la numération binaire, nous limiterons le codage sur 8 bits, principe de la conversion d'un entier de la base 10 vers la base 2 en spécifiant les différentes étapes (soit les divisions successives, soit à l'aide des puissances de 2). Nous pouvons envisager de produire de petits algorithmes adaptés aux deux méthodes précitées.
+  * Etude de la numération binaire, nous limiterons le codage sur 8 bits, principe de la conversion d'un entier de la base 10 vers la base 2 en spécifiant les différentes étapes (soit les divisions successives, soit à l'aide des puissances de 2). Nous pouvons envisager de produire de petits algorithmes (se servir des exemples : [algorithme universel de passage dans une base ](https://openclassrooms.com/fr/courses/1155761-du-decimal-au-binaire)adaptés aux deux méthodes précitées. Nous avons un support d'activités à, l'adresse : [activités débranchées et algorithmes de conversion](http://culturemath.ens.fr/content/tour-de-magie-binaire). 
+ * Cela se corse : opération d'addition binaire. Après avoir codé le 23 -> (00010111) et 56 -> (00111000), il s'agit de les additionner et apprentissage de l'addition binaire (00010111)+(00111000)=(01001111) -> opérateur booléen "OU" (on peut dresser la table de vérité du OU). Cela se corse si nous avons une opération plus complexe -> Si nous avions à effectuer l'opération 23+56+25 (que faire ds retenues ?). L'opérateur "OU" et son application en python dans les structures conditionnelles (x>1)or(x<10) -> réponse False ou True.
+ * Vient ensuite le temps de la multiplication binaire -> opérateur "ET". 
+
 
 
 

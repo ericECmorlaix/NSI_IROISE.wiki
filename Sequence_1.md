@@ -17,7 +17,7 @@ Nous sommes sous interpreteur python et nous voulons comprendre comment est réa
   * Vient ensuite le temps de la multiplication binaire -> opérateur "ET". Nous partons d'un exemple simple (3 x 2) -> 0011 * 0010 = 0110 (on peut dresser la table de vérité du ET). L'opérateur "ET" et son application en python dans les structures conditionnelles (x>=1)and(x<10) -> réponse False ou True. Le cas de la multiplication par 2 fait l'objet d'une petite recherche entre pairs -> extension multiplication par une puissance de 2. On peut envisager d'étendre à la division d'une valeur binaire par une puissance de 2. Extension à l'algorithme permettant de multiplier deux nombres binaires (décalages)
   * L'opérateur "non" en python (not True -> False)
 - **Activité 3** : La base 16 et son application écriture des entiers, adaptation de l'algorithme de conversion (int('0x00A2',16), hex(34) en python). Codage des nombres en binaire -> table ASCII
-
+- **Activité 4** : Les nombres négatifs : complément à 2 (application des opérateurs précédents)
 
 
 

@@ -13,7 +13,7 @@ Il faut arriver à les faire réfléchir sur la *numération de position* et la 
   * __Partie 1__ : petit exposé sur les méthodes de codage trouvées et synthèse sous forme de carte heuristique. Retour sur le codage en général dans une base B et son expression simplifiée.<br/>
   * __Partie 2__ : le codage en base 2 "principe des cartes 4 blanches à retourner" (découverte des valeurs de chacune des cartes et de leur disposition ordonnée, les puissances de 2..., recherche de la valeur sous forme de cartes de la valeur 13 par exemple, réflexion sur la méthode pour y arriver -> méthode soustractive)<br/>
 
-- **<u>Activité 3 : découverte du codage en binaire et de l'addition binaire</u>** : <br/>
+- **<u>Activité 3 : </u>découverte du codage en binaire et de l'addition binaire** : <br/>
 Problématique  : " Une machine doit faire un calcul élémentaire, comment réalise-t-elle cette opération ? " <br/><br/>
 Sous jupyter, nous sommes sous interpreteur python et nous allons pas à pas comprendre comment est réalisée l'opération suivante :   * 23 + 56 (le résultat affiché est 79)<br/>
   * <i>Premier temps :</i> les nombres entiers naturels <br/>
@@ -21,15 +21,17 @@ Sous jupyter, nous sommes sous interpreteur python et nous allons pas à pas com
      * Cela se corse : <b>opération d'addition binaire</b>. Après avoir codé le 23 -> (00010111) et 56 -> (00111000), il s'agit de les additionner et apprentissage de l'addition binaire (00010111)+(00111000)=(01001111)
 
   * <i>Second temps :</i> les entiers relatifs -> Justification du fait qu'un calculateur ne peut effectuer de soustraction <br/>
- <br/>
     * Le codage se fera sur  8 bits dont un bit de signe, algorithme prenant en compte la recherche de l'opposé du nombre positif en générant le complément restreint (CR = Complément à 1) puis l'addition de la valeur 1 pour obtenir le complément à 2. Méthode Si X = 00111101, on peut écrire que X + CR(X) = 2<sup>8</sup>-1, après manipulation de formule, on trouve que le complément vrai (CV -> Complément à 2) = 2<sup>8</sup>-X
     * Cela se corse : opération d'addition binaire avec un nombre négatif  * 56 + (-23) (le résultat affiché est +33)<br/>. Après avoir codé 56 -> (00111000), il s'agit de coder -23 en complément à 2. Compléter l'algorithme permettant d'obtenir le complément à 2 d'un nombre négatif.<br/>
-Comment peut on faire pour détecter une erreur de signe ?
-  * <i>Troisième temps :</i> la multiplication binaire <br/> Activité débranchée <br/>
-  Le cas de la multiplication par 2 fait l'objet d'une petite recherche entre pairs sur l'exemple suivant 1011 * 1101 -> étude des décalages et des additions partielles. Etude d'un algorithme sur papier
+    * Comment peut on faire pour détecter une erreur de signe ?<br/>
+  * <i>Troisième temps : </i>Activité débranchée :  la multiplication binaire <br/>  
+    * Le cas de la multiplication par 2 fait l'objet d'une petite recherche entre pairs sur l'exemple suivant 1011 * 1101 -> étude des décalages et des additions partielles. 
+    * Etude d'un algorithme sur papier pour un multiplication sur 4 bits
   
-- **Activité 4 ** : La base 16 et son application écriture des entiers, adaptation de l'algorithme de conversion (int('0x00A2',16), hex(34) en python). Codage des nombres en binaire -> table ASCII et étude du contenu d'un fichier texte en activité débranchée.
-- **Activité 4** : Les nombres négatifs : complément à 2 (application des opérateurs précédents)
+- **<u>Activité 4  :</u> La base 16 et son application sur l'écriture des entiers** <br/>
+  * Adaptation de l'algorithme de conversion (int('0x00A2',16), hex(34) en python). 
+  * Codage des nombres en binaire -> table ASCII et étude du contenu d'un fichier texte en activité débranchée.<br/>
+- **<u>Activité 5 :</u> Les nombres décimaux : notion de précision** <br/>
 
 
 

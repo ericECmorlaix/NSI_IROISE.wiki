@@ -1,8 +1,8 @@
 # ``Titre : Numération et calculs
-- **Pré-requis** : recherche rapide sur Internet de 3 différents systèmes de numération de façon individuelle
+- **Pré-requis** : recherche rapide sur Internet de **3** différents systèmes de numération de façon individuelle
 
-  exemples : 
-[Un condensé de pratiques](http://maths.spip.ac-rouen.fr/IMG/pdf/semaine_des_maths_2014.pdf)`</br>`
+  exemples : <br/>
+[Un condensé de pratiques](http://maths.spip.ac-rouen.fr/IMG/pdf/semaine_des_maths_2014.pdf)<br/>
 [Les différents systèmes](http://www.maths-rometus.org/mathematiques/maths-et-nombres/histoire-de-la-numeration.asp#id1120)
 
 

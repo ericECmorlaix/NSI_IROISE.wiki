@@ -1,18 +1,18 @@
 # ``Titre : Numération et calculs
-- **Pré-requis** : recherche rapide sur Internet de **3** différents systèmes de numération de façon individuelle
+- **Activité de recherche** : recherche rapide sur Internet de **3** différents systèmes de numération de façon individuelle
 
   exemples : <br/>
 [Un condensé de pratiques](http://maths.spip.ac-rouen.fr/IMG/pdf/semaine_des_maths_2014.pdf)<br/>
 [Les différents systèmes](http://www.maths-rometus.org/mathematiques/maths-et-nombres/histoire-de-la-numeration.asp#id1120)<br/>
 [La numérisation de l'information](http://info.blaisepascal.fr/isn-information-numerique)<br/>
 IL s'agit de mettre en évidence la notion de l'écriture simplifiée dans une base B (exemple de symboles autres que les chiffres au fil des civilisations : maya, mesopotamien, romain, décimal, chinois... <br/>
-<img src="maya.jpg" border="1"><br/>
-Il faut arriver à les faire réfléchir sur la numération de position et la numération additive
+Il faut arriver à les faire réfléchir sur la *numération de position* et la *numération additive*<br/>
 
 - **Activité débranchée** : Problématique : "comment calculez vous ?"
-
-  petit exposé sur les méthodes de codage trouvées et synthèse sous forme de carte heuristique. Des compléments seront 
-  données le cas échéant.
+  
+__Partie 1__ : petit exposé sur les méthodes de codage trouvées et synthèse sous forme de carte heuristique. 
+Retour sur le codage en général dans une base B et son expression simplifiée. 
+__PArtie 2__ : le codage en base 2 "principe des cartes 4 blanches à retourner" (découverte des valeurs de chacune des cartes et de leur disposition ordonnée, les puissances de 2..., recherche de la valeur sous forme de cartes de la valeur 13 par exemple, réflexion sur la méthode pour y arriver -> méthode soustractive)
 
 - **Activité 2** : Problématique  : " Une machine doit faire un calcul élémentaire, comment automatiser cette opération ? "
 Nous sommes sous interpreteur python et nous voulons comprendre comment est réalisée l'opération suivante : 

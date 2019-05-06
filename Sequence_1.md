@@ -1,7 +1,10 @@
-# # Titre : Numération et calculs
+# ``Titre : Numération et calculs
 - **Pré-requis** : recherche rapide sur Internet des différents systèmes de numération de façon individuelle
 
-  exemples : [Un condensé de pratiques](http://maths.spip.ac-rouen.fr/IMG/pdf/semaine_des_maths_2014.pdf)
+  exemples : 
+[Un condensé de pratiques](http://maths.spip.ac-rouen.fr/IMG/pdf/semaine_des_maths_2014.pdf)
+[Les différents systèmes](http://www.maths-rometus.org/mathematiques/maths-et-nombres/histoire-de-la-numeration.asp#id1120)
+
 
 - **Activité débranchée** : Problématique : "comment calculez vous ?"
 

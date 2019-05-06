@@ -10,15 +10,16 @@ Il faut arriver à les faire réfléchir sur la *numération de position* et la 
 
 - **Activité 2 : débranchée** : Problématique : "comment calculez vous ?"
   
-- __Partie 1__ : petit exposé sur les méthodes de codage trouvées et synthèse sous forme de carte heuristique. 
+-- __Partie 1__ : petit exposé sur les méthodes de codage trouvées et synthèse sous forme de carte heuristique. 
 Retour sur le codage en général dans une base B et son expression simplifiée.<br/>
-- __Partie 2__ : le codage en base 2 "principe des cartes 4 blanches à retourner" (découverte des valeurs de chacune des cartes et de leur disposition ordonnée, les puissances de 2..., recherche de la valeur sous forme de cartes de la valeur 13 par exemple, réflexion sur la méthode pour y arriver -> méthode soustractive)<br/>
+-- __Partie 2__ : le codage en base 2 "principe des cartes 4 blanches à retourner" (découverte des valeurs de chacune des cartes et de leur disposition ordonnée, les puissances de 2..., recherche de la valeur sous forme de cartes de la valeur 13 par exemple, réflexion sur la méthode pour y arriver -> méthode soustractive)<br/>
 
-- **Activité 3 : découverte du codage en binaire et de l'addition binaire** : Problématique  : " Une machine doit faire un calcul élémentaire, comment réalise-t-elle cette opération ? " <br/>
+- **Activité 3 : découverte du codage en binaire et de l'addition binaire** : <br/>
+Problématique  : " Une machine doit faire un calcul élémentaire, comment réalise-t-elle cette opération ? " <br/>
 Sous jupyter, nous sommes sous interpreteur python et nous allons pas à pas comprendre comment est réalisée l'opération suivante :   * 23 + 56 (le résultat affiché est 79)<br/>
-<u>Premier temps :</u> les nombres entiers naturels <br/>
-  * Etude de la numération binaire, nous limiterons le codage sur 8 bits, principe de la conversion d'un entier de la base 10 vers la base 2 en spécifiant les différentes étapes (soit les divisions successives, soit à l'aide des puissances de 2). Nous pouvons envisager de produire de petits algorithmes (se servir des exemples ([algorithme universel de passage dans une base ](https://openclassrooms.com/fr/courses/1155761-du-decimal-au-binaire)) adaptés aux deux méthodes précitées. Nous avons un support d'activités à, l'adresse : [activités débranchées et algorithmes de conversion](http://culturemath.ens.fr/content/tour-de-magie-binaire).<br/>
- * Cela se corse : opération d'addition binaire. Après avoir codé le 23 -> (00010111) et 56 -> (00111000), il s'agit de les additionner et apprentissage de l'addition binaire (00010111)+(00111000)=(01001111)
+---<u>Premier temps :</u> les nombres entiers naturels <br/>
+  ---* Etude de la numération binaire, nous limiterons le codage sur 8 bits, principe de la conversion d'un entier de la base 10 vers la base 2 en spécifiant les différentes étapes (soit les divisions successives, soit à l'aide des puissances de 2). Nous pouvons envisager de produire de petits algorithmes (se servir des exemples ([algorithme universel de passage dans une base ](https://openclassrooms.com/fr/courses/1155761-du-decimal-au-binaire)) adaptés aux deux méthodes précitées. Nous avons un support d'activités à, l'adresse : [activités débranchées et algorithmes de conversion](http://culturemath.ens.fr/content/tour-de-magie-binaire).<br/>
+ ---* Cela se corse : <b>opération d'addition binaire</b>. Après avoir codé le 23 -> (00010111) et 56 -> (00111000), il s'agit de les additionner et apprentissage de l'addition binaire (00010111)+(00111000)=(01001111)
 
 <u>Second temps :</u> les entiers relatifs <br/>
 Justification du fait qu'un calculateur ne peut effectuer de soustraction <br/>

@@ -31,10 +31,13 @@ Sous jupyter, nous sommes sous interpreteur python et nous allons pas à pas com
 - **<u>Activité 4  :</u> La base 16 et son application sur l'écriture des entiers** <br/>
   * Adaptation de l'algorithme de conversion (int('0x00A2',16), hex(34) en python). 
   * Codage des nombres en binaire -> table ASCII et étude du contenu d'un fichier texte en activité débranchée.<br/>
-- **<u>Activité 5 :</u> Les nombres fractionnaires : notion de précision** <br/>
+
+- **<u>Activité 5 :</u> Les nombres décimaux : notion de précision** <br/>
   * <i>Premier temps:</i> Ecriture d'un nombre décimal en base 10 (par exemple 45,23)
   * <i>Second temps:</i> Adaptation au binaire (décalages vers la droite ou la gauche), compléter l'algorithme de conversion de la partie fractionnaire sur le notebook
-  * <i>Troisième temps: </i> effectuer l'opération 0.3 + 0.4, que remarquez vous ? Justifier le résultat
+  * <i>Troisième temps: </i> effectuer l'opération 0.3 + 0.4, que remarquez vous ? Justifier le résultat. Si le codage se fait sur 8 bits pour la partie entière et de 3 bits pour la partie fractionnaire, quelle précision a-t-on ?
 
-
+- **<u>Activité 6  :</u> Les nombres à virgule flottante** <br/>
+  * Etude en groupe du document suivant : [formatage des nombres](https://www.iro.umontreal.ca/~monnier/1215/notes-floats.pdf)
+  * Etude d'un nombre en simple précision à la norme IEEE 754 : constitution (signe, mantisse (partie entière sous-entendue), exposant -> pourquoi le décalage). Coder 15,235 en format simple précison<br/>
 

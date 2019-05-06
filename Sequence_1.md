@@ -9,10 +9,11 @@ IL s'agit de mettre en évidence la notion de l'écriture simplifiée dans une b
 Il faut arriver à les faire réfléchir sur la *numération de position* et la *numération additive*<br/>
 
 - **Activité 2 : débranchée** : Problématique : "comment calculez vous ?"
-  
--- __Partie 1__ : petit exposé sur les méthodes de codage trouvées et synthèse sous forme de carte heuristique. 
-Retour sur le codage en général dans une base B et son expression simplifiée.<br/>
--- __Partie 2__ : le codage en base 2 "principe des cartes 4 blanches à retourner" (découverte des valeurs de chacune des cartes et de leur disposition ordonnée, les puissances de 2..., recherche de la valeur sous forme de cartes de la valeur 13 par exemple, réflexion sur la méthode pour y arriver -> méthode soustractive)<br/>
+
+
+&nbsp;
+-  __Partie 1__ : petit exposé sur les méthodes de codage trouvées et synthèse sous forme de carte heuristique. Retour sur le codage en général dans une base B et son expression simplifiée.<br/>
+-  __Partie 2__ : le codage en base 2 "principe des cartes 4 blanches à retourner" (découverte des valeurs de chacune des cartes et de leur disposition ordonnée, les puissances de 2..., recherche de la valeur sous forme de cartes de la valeur 13 par exemple, réflexion sur la méthode pour y arriver -> méthode soustractive)<br/>
 
 - **Activité 3 : découverte du codage en binaire et de l'addition binaire** : <br/>
 Problématique  : " Une machine doit faire un calcul élémentaire, comment réalise-t-elle cette opération ? " <br/>

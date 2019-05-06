@@ -41,3 +41,8 @@ Sous jupyter, nous sommes sous interpreteur python et nous allons pas à pas com
   * Etude en groupe du document suivant : [formatage des nombres](https://www.iro.umontreal.ca/~monnier/1215/notes-floats.pdf)
   * Etude d'un nombre en simple précision à la norme IEEE 754 : constitution (signe, mantisse (partie entière sous-entendue), exposant -> pourquoi le décalage). Coder 15,235 en format simple précison<br/>
 
+- **<u>Activité 7 :</u> La numération babylonienne** <br/>
+  * Etude en groupe des documents suivants : 
+    * [le principe de la numération babylonnienne](http://culturemath.ens.fr/nodeimages/images/Compter.pdf) 
+    * [numération babylonnienne](https://www.dcode.fr/nombres-babyloniens)
+  * Travail de codage situé sur le notebook<br/>

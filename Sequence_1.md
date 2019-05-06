@@ -3,8 +3,10 @@
 
   exemples : <br/>
 [Un condensé de pratiques](http://maths.spip.ac-rouen.fr/IMG/pdf/semaine_des_maths_2014.pdf)<br/>
-[Les différents systèmes](http://www.maths-rometus.org/mathematiques/maths-et-nombres/histoire-de-la-numeration.asp#id1120)
-
+[Les différents systèmes](http://www.maths-rometus.org/mathematiques/maths-et-nombres/histoire-de-la-numeration.asp#id1120)<br/>
+[La numérisation de l'information](http://info.blaisepascal.fr/isn-information-numerique)<br/>
+IL s'agit de mettre en évidence la notion de l'écriture simplifiée dans une base B (exemple de symboles autres que les chiffres au fil des civilisations : maya, mesopotamien, romain, décimal, chinois... <br/>
+Il faut arriver à les faire réfléchir sur la numération de position et la numération additive
 
 - **Activité débranchée** : Problématique : "comment calculez vous ?"
 

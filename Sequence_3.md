@@ -20,3 +20,8 @@ récupération du fichier compressé contenant le message de consigne suivant " 
 
 (4) Activité assistée par groupe : élaboration d'un script python 
 
+## **<u>Activité 7 :</u> La numération babylonienne** <br/>
+  * Etude en groupe des documents suivants : 
+    * [le principe de la numération babylonnienne](http://culturemath.ens.fr/nodeimages/images/Compter.pdf) 
+    * [numération babylonnienne](https://www.dcode.fr/nombres-babyloniens)
+  * Travail de codage situé sur le notebook<br/>

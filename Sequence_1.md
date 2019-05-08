@@ -27,7 +27,7 @@
     > Initiation d'une carte mentale partagée (Mindomo) pour collecter les réponses et lancement de l'activité suivante de recherche pour l'enrichir...
   
 ***
-## **<u>Activité 1 : Recherche :</u>** recherche rapide sur Internet de **3** différents systèmes de numération de façon individuelle
+## **<u>Activité 1 : Recherche :</u>** recherche rapide sur Internet de quelques différents systèmes de numération de façon individuelle
 
   A partir des exemples proposés suivants les élèves mènent leurs recherches afin de pouvoir exposer rapidement un système de numération à la classe  :
 - [Un condensé de pratiques](http://maths.spip.ac-rouen.fr/IMG/pdf/semaine_des_maths_2014.pdf) ;
@@ -35,7 +35,9 @@
 - [La numérisation de l'information](http://info.blaisepascal.fr/isn-information-numerique).
 > Cette activité initiée en classe sera à finaliser en dehors pour la prochaine séance.
 
-> IL s'agit de mettre en évidence la notion de l'écriture simplifiée dans une base B (exemple de symboles autres que les chiffres au fil des civilisations : maya, mesopotamien, romain, décimal, chinois…
+> On veillera à répartir les thèmes de recherches de sorte à couvrir un maximum de systèmes différents et à raison de deux deux systèmes par élèves.
+
+> Il s'agit de mettre en évidence la notion de l'écriture simplifiée dans une base B (exemple de symboles autres que les chiffres au fil des civilisations : maya, mesopotamien, romain, décimal, chinois…
 
 > Il faut arriver à les faire réfléchir sur la *numération de position* et la *numération additive*
 ***

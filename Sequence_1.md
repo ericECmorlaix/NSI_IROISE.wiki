@@ -1,5 +1,22 @@
 # Titre : Numération et calculs
-- **<u>Activité 1 : Recherche :</u>** recherche rapide sur Internet de **3** différents systèmes de numération de façon individuelle
+***
+## Situation pédagogique :
+
+ Début d'année de première, au préalable les élèves auront pris en main l'environnement interactif des Jupyter Notebook afin d'être capable à minima :
+- de créer ses propres notes de cours et de rendre compte dans ce format (Markdown) ;
+    > A partir d'une série de bloc-notes les élèves découvrent (ou redécouvrent) le fonctionnement d'un environnement Jupyter en local (Anaconda) et distant (JupyterHub et/ou Microsoft Azure Notebook ou Google Colaboratory) et l'appliquent à la rédaction de compte-rendus personnels d'activité.
+- d'y exécuter des scripts en programmation Python3 basique :
+    > Rappels synthétiques des notions d'algorithmie normalement vu en classe de seconde (Séquences d'instructions, variable, entrée (input()), sortie (print()), alternative (if…: elif…: else…:), boucle (for et while), fonction…).
+
+##### Durée estimée de 3 à 5 heures selon les besoins...   
+***
+## **<u>Activité 0 : Que sais-je en numération ? :</u>** 
+ Avant la fin d'une séance de la séquence préalable, réalisation d'un état des lieu de ce que sait le groupe en terme de numération par un questionnement :
+- Sais-tu compter ?
+- Si oui expliques nous ?
+    > (notion d'algorithme)  
+***
+## **<u>Activité 1 : Recherche :</u>** recherche rapide sur Internet de **3** différents systèmes de numération de façon individuelle
 
   exemples : <br/>
 [Un condensé de pratiques](http://maths.spip.ac-rouen.fr/IMG/pdf/semaine_des_maths_2014.pdf)<br/>
@@ -7,12 +24,12 @@
 [La numérisation de l'information](http://info.blaisepascal.fr/isn-information-numerique)<br/>
 IL s'agit de mettre en évidence la notion de l'écriture simplifiée dans une base B (exemple de symboles autres que les chiffres au fil des civilisations : maya, mesopotamien, romain, décimal, chinois... <br/>
 Il faut arriver à les faire réfléchir sur la *numération de position* et la *numération additive*<br/>
-
-- **<u>Activité 2 : débranchée </u>** : Problématique : "comment calculez vous ?" <br/>
+***
+## **<u>Activité 2 : débranchée </u>** : Problématique : "comment calculez vous ?" <br/>
 
   * __Partie 1__ : petit exposé sur les méthodes de codage trouvées et synthèse sous forme de carte heuristique. Retour sur le codage en général dans une base B et son expression simplifiée.<br/>
   * __Partie 2__ : le codage en base 2 "principe des cartes 4 blanches à retourner" (découverte des valeurs de chacune des cartes et de leur disposition ordonnée, les puissances de 2..., recherche de la valeur sous forme de cartes de la valeur 13 par exemple, réflexion sur la méthode pour y arriver -> méthode soustractive)<br/>
-
+***
 - **<u>Activité 3 : </u>découverte du codage en binaire et de l'addition binaire** : <br/>
 Problématique  : " Une machine doit faire un calcul élémentaire, comment réalise-t-elle cette opération ? " <br/><br/>
 Sous jupyter, nous sommes sous interpreteur python et nous allons pas à pas comprendre comment est réalisée l'opération suivante :   * 23 + 56 (le résultat affiché est 79)<br/>
@@ -27,20 +44,20 @@ Sous jupyter, nous sommes sous interpreteur python et nous allons pas à pas com
   * <i>Troisième temps : </i>Activité débranchée :  la multiplication binaire <br/>  
     * Le cas de la multiplication par 2 fait l'objet d'une petite recherche entre pairs sur l'exemple suivant 1011 * 1101 -> étude des décalages et des additions partielles. 
     * Etude d'un algorithme sur papier pour un multiplication sur 4 bits
-  
+***  
 - **<u>Activité 4  :</u> La base 16 et son application sur l'écriture des entiers** <br/>
   * Adaptation de l'algorithme de conversion (int('0x00A2',16), hex(34) en python). 
   * Codage des nombres en binaire -> table ASCII et étude du contenu d'un fichier texte en activité débranchée.<br/>
-
+***
 - **<u>Activité 5 :</u> Les nombres décimaux : notion de précision** <br/>
   * <i>Premier temps:</i> Ecriture d'un nombre décimal en base 10 (par exemple 45,23)
   * <i>Second temps:</i> Adaptation au binaire (décalages vers la droite ou la gauche), compléter l'algorithme de conversion de la partie fractionnaire sur le notebook
   * <i>Troisième temps: </i> effectuer l'opération 0.3 + 0.4, que remarquez vous ? Justifier le résultat. Si le codage se fait sur 8 bits pour la partie entière et de 3 bits pour la partie fractionnaire, quelle précision a-t-on ?
-
+***
 - **<u>Activité 6  :</u> Les nombres à virgule flottante** <br/>
   * Etude en groupe du document suivant : [formatage des nombres](https://www.iro.umontreal.ca/~monnier/1215/notes-floats.pdf)
   * Etude d'un nombre en simple précision à la norme IEEE 754 : constitution (signe, mantisse (partie entière sous-entendue), exposant -> pourquoi le décalage). Coder 15,235 en format simple précison<br/>
-
+***
 - **<u>Activité 7 :</u> La numération babylonienne** <br/>
   * Etude en groupe des documents suivants : 
     * [le principe de la numération babylonnienne](http://culturemath.ens.fr/nodeimages/images/Compter.pdf) 

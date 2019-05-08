@@ -11,7 +11,7 @@
 - de créer ses propres notes de cours et de rendre compte dans ce format (Markdown) ;
     > A partir d'une série de bloc-notes les élèves découvrent (ou redécouvrent) le fonctionnement d'un environnement Jupyter en local (Anaconda) et distant (JupyterHub et/ou Microsoft Azure Notebook ou Google Colaboratory) et l'appliquent à la rédaction de compte-rendus personnels d'activité.
 - d'y exécuter des scripts en programmation Python3 basique :
-    > Rappels synthétiques des notions de programmation en Python3 (d'algorithmie) normalement vu en classe de seconde (Séquences d'instructions, variable, entrée (input()), sortie (print()), alternative (if…: elif…: else…:), boucle (for et while), fonction…).
+    > Rappels synthétiques des notions de programmation en Python3 (d'algorithmie) normalement vu en classe de seconde (Séquences d'instructions, variable, entrée (input()), sortie (print()), alternative (if…: elif…: else…:), boucle (for et while), fonction, liste…).
 
 ##### Durée estimée de 3 à 5 heures selon les besoins...   
 ***
@@ -19,7 +19,7 @@
  Avant la fin d'une séance de la séquence préalable, réalisation d'un état des lieu de ce que sait le groupe en terme de numération par un questionnement :
 - Savez-vous compter ?
 - Si oui, expliquez moi (comme si vous deviez le faire à un enfant qui ne le sait pas…)(notion d'algorithme) ?
-    > L'objectif est de se rappeler le système de numération décimal, son fonctionnement en position, et de faire émerger un peu de vocabulaire: symbole, chiffre, nombre, unité, rang, base, puissance, numération additive, numération de position… 
+    > L'objectif est de se rappeler le système de numération décimal, son fonctionnement en position, et de faire émerger un peu de vocabulaire: chiffre, nombre, unité, rang, base, puissance… 
 - Connaissez-vous d'autres systèmes ? As-t'on toujours compté comme ça (en base 10) ?
     > Initiation d'une carte mentale partagée (Mindomo) pour collecter les réponses et lancement de l'activité suivante de recherche pour l'enrichir...
   

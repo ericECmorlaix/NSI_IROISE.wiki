@@ -6,7 +6,7 @@
 - de créer ses propres notes de cours et de rendre compte dans ce format (Markdown) ;
     > A partir d'une série de bloc-notes les élèves découvrent (ou redécouvrent) le fonctionnement d'un environnement Jupyter en local (Anaconda) et distant (JupyterHub et/ou Microsoft Azure Notebook ou Google Colaboratory) et l'appliquent à la rédaction de compte-rendus personnels d'activité.
 - d'y exécuter des scripts en programmation Python3 basique :
-    > Rappels synthétiques des notions d'algorithmie normalement vu en classe de seconde (Séquences d'instructions, variable, entrée (input()), sortie (print()), alternative (if…: elif…: else…:), boucle (for et while), fonction…).
+    > Rappels synthétiques des notions de programmation en Python3 (d'algorithmie) normalement vu en classe de seconde (Séquences d'instructions, variable, entrée (input()), sortie (print()), alternative (if…: elif…: else…:), boucle (for et while), fonction…).
 
 ##### Durée estimée de 3 à 5 heures selon les besoins...   
 ***
@@ -21,12 +21,15 @@
 ***
 ## **<u>Activité 1 : Recherche :</u>** recherche rapide sur Internet de **3** différents systèmes de numération de façon individuelle
 
-  exemples : <br/>
-[Un condensé de pratiques](http://maths.spip.ac-rouen.fr/IMG/pdf/semaine_des_maths_2014.pdf)<br/>
-[Les différents systèmes](http://www.maths-rometus.org/mathematiques/maths-et-nombres/histoire-de-la-numeration.asp#id1120)<br/>
-[La numérisation de l'information](http://info.blaisepascal.fr/isn-information-numerique)<br/>
-IL s'agit de mettre en évidence la notion de l'écriture simplifiée dans une base B (exemple de symboles autres que les chiffres au fil des civilisations : maya, mesopotamien, romain, décimal, chinois... <br/>
-Il faut arriver à les faire réfléchir sur la *numération de position* et la *numération additive*<br/>
+  A partir des exemples proposés suivants les élèves mènent leurs recherches afin de pouvoir exposer rapidement un système de numération à la classe  :
+- [Un condensé de pratiques](http://maths.spip.ac-rouen.fr/IMG/pdf/semaine_des_maths_2014.pdf) ;
+- [Les différents systèmes](http://www.maths-rometus.org/mathematiques/maths-et-nombres/histoire-de-la--numeration.asp#id1120) ;
+- [La numérisation de l'information](http://info.blaisepascal.fr/isn-information-numerique).
+> Cette activité initiée en classe sera à finaliser en dehors pour la prochaine séance.
+
+> IL s'agit de mettre en évidence la notion de l'écriture simplifiée dans une base B (exemple de symboles autres que les chiffres au fil des civilisations : maya, mesopotamien, romain, décimal, chinois…
+
+> Il faut arriver à les faire réfléchir sur la *numération de position* et la *numération additive*
 ***
 ## **<u>Activité 2 : débranchée </u>** : Problématique : "comment calculez vous ?" <br/>
 

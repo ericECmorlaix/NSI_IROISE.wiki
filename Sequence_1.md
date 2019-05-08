@@ -22,14 +22,14 @@
  Avant la fin d'une séance de la séquence préalable, réalisation d'un état des lieu de ce que sait le groupe en terme de numération par un questionnement :
 - Savez-vous compter ?
 - Si oui, expliquez moi (comme si vous deviez le faire à un enfant qui ne le sait pas…)(notion d'algorithme) ?
-    > L'objectif est de se rappeler le système de numération décimal, son fonctionnement en position, et de faire émerger un peu de vocabulaire: chiffre, nombre, unité, rang, base, puissance… 
+    > L'objectif est de se rappeler le système de numération décimal, son fonctionnement en position, et de faire émerger un peu de vocabulaire: chiffre, nombre, unité, rang, base, coefficient, puissance… 
 - Connaissez-vous d'autres systèmes ? As-t'on toujours compté comme ça (en base 10) ?
     > Initiation d'une carte mentale partagée (Mindomo) pour collecter les réponses et lancement de l'activité suivante de recherche pour l'enrichir...
   
 ***
 ## **<u>Activité 1 : Recherche :</u>** recherche rapide sur Internet de quelques différents systèmes de numération de façon individuelle
 
-  A partir des exemples proposés suivants les élèves mènent leurs recherches afin de pouvoir exposer rapidement un système de numération à la classe  :
+  A partir des exemples proposés suivants les élèves mènent leurs recherches afin de pouvoir exposer rapidement (défi de 180s) un système de numération à la classe  :
 - [Un condensé de pratiques](http://maths.spip.ac-rouen.fr/IMG/pdf/semaine_des_maths_2014.pdf) ;
 - [Les différents systèmes](http://www.maths-rometus.org/mathematiques/maths-et-nombres/histoire-de-la--numeration.asp#id1120) ;
 - [La numérisation de l'information](http://info.blaisepascal.fr/isn-information-numerique).
@@ -41,12 +41,17 @@
 
 > Il faut arriver à les faire réfléchir sur la *numération de position* et la *numération additive*
 ***
-## **<u>Activité 2 : débranchée </u>** : Problématique : "comment calculez vous ?" <br/>
+## **<u>Activité 2 débranchée </u>** : Problématique : "comment calculez vous ?"
+- petit exposé sur les méthodes de codage trouvées et synthèse sous forme de carte heuristique ;
+- retour sur le codage en général dans une base B et établissement de son expression simplifiée ;
+- le codage en base 2 "principe des cartes 5 blanches à retourner" (découverte des valeurs de chacune des cartes et de leur disposition ordonnée, les puissances de 2..., recherche de la valeur sous forme de cartes de la valeur 13 par exemple
 
-  * __Partie 1__ : petit exposé sur les méthodes de codage trouvées et synthèse sous forme de carte heuristique. Retour sur le codage en général dans une base B et son expression simplifiée.<br/>
-  * __Partie 2__ : le codage en base 2 "principe des cartes 4 blanches à retourner" (découverte des valeurs de chacune des cartes et de leur disposition ordonnée, les puissances de 2..., recherche de la valeur sous forme de cartes de la valeur 13 par exemple, réflexion sur la méthode pour y arriver -> méthode soustractive)<br/>
+- réflexion sur la méthode pour y arriver -> méthode soustractive. Ecrire l'algorithme.
+- réflexion sur un autre méthode -> méthode par divisions entières successives. Ecrire l'algorithme. 
 ***
-## **<u>Activité 3 : </u>découverte du codage en binaire et de l'addition binaire** : <br/>
+## **<u>Activité 3 branchée : </u> découverte du codage en binaire et de l'addition binaire** :
+- Implémenter un convertisseur décimal -> binaire en binôme chacun selon une des méthodes, vérifier que chacun de vos script produit le même résultat la méthode python bin() produit.
+- 
 Problématique  : " Une machine doit faire un calcul élémentaire, comment réalise-t-elle cette opération ? " <br/><br/>
 Sous jupyter, nous sommes sous interpreteur python et nous allons pas à pas comprendre comment est réalisée l'opération suivante :   * 23 + 56 (le résultat affiché est 79)<br/>
   * <i>Premier temps :</i> les nombres entiers naturels <br/>

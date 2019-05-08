@@ -1,8 +1,8 @@
 # Titre : Numération et calculs
 ***
 ## Lien au référentiel :
-- 
-- 
+- Représentation des données : valeurs et types de base
+- Représentation des données : types construits
 - 
 ***
 ## Situation pédagogique :

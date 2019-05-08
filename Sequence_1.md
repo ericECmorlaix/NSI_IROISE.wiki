@@ -47,40 +47,38 @@
 - le codage en base 2 "principe des cartes 5 blanches à retourner" (découverte des valeurs de chacune des cartes et de leur disposition ordonnée, les puissances de 2..., recherche de la valeur sous forme de cartes de la valeur 13 par exemple
 
 - réflexion sur la méthode pour y arriver -> méthode soustractive. Ecrire l'algorithme.
-- réflexion sur un autre méthode -> méthode par divisions entières successives. Ecrire l'algorithme. 
+- réflexion sur un autre méthode -> méthode par divisions entières successives. Ecrire l'algorithme.
+    > Nous avons un support d'activités à l'adresse : [activités débranchées et algorithmes de conversion](http://culturemath.ens.fr/content/tour-de-magie-binaire)
 ***
 ## **<u>Activité 3 branchée : </u> découverte du codage en binaire et de l'addition binaire** :
-- Implémenter un convertisseur décimal -> binaire en binôme chacun selon une des méthodes, vérifier que chacun de vos script produit le même résultat la méthode python bin() produit.
-- 
-Problématique  : " Une machine doit faire un calcul élémentaire, comment réalise-t-elle cette opération ? " <br/><br/>
-Sous jupyter, nous sommes sous interpreteur python et nous allons pas à pas comprendre comment est réalisée l'opération suivante :   * 23 + 56 (le résultat affiché est 79)<br/>
-  * <i>Premier temps :</i> les nombres entiers naturels <br/>
-    * Etude de la numération binaire, nous limiterons le codage sur 8 bits, principe de la conversion d'un entier de la base 10 vers la base 2 en spécifiant les différentes étapes (soit les divisions successives, soit à l'aide des puissances de 2). Nous pouvons envisager de produire de petits algorithmes (se servir des exemples ([algorithme universel de passage dans une base ](https://openclassrooms.com/fr/courses/1155761-du-decimal-au-binaire)) adaptés aux deux méthodes précitées. Nous avons un support d'activités à, l'adresse : [activités débranchées et algorithmes de conversion](http://culturemath.ens.fr/content/tour-de-magie-binaire).<br/>
-     * Cela se corse : <b>opération d'addition binaire</b>. Après avoir codé le 23 -> (00010111) et 56 -> (00111000), il s'agit de les additionner et apprentissage de l'addition binaire (00010111)+(00111000)=(01001111)
+- [EM] Implémenter un convertisseur décimal -> binaire en binôme chacun selon une des méthodes, vérifier que chacun de vos script produit le même résultat la méthode python `bin()` produit.
+    > aide : [algorithme universel de passage dans une base ](https://openclassrooms.com/fr/courses/1155761-du-decimal-au-binaire)
+- [EM] Opérations addition binaire avec la problématique du dépassement, …
+    > Cela se corse : <b>opération d'addition binaire</b>. Après avoir codé le 23 -> (00010111) et 56 -> (00111000), il s'agit de les additionner et apprentissage de l'addition binaire (00010111)+(00111000)=(01001111)
 
-  * <i>Second temps :</i> les entiers relatifs -> Justification du fait qu'un calculateur ne peut effectuer de soustraction <br/>
-    * Le codage se fera sur  8 bits dont un bit de signe, algorithme prenant en compte la recherche de l'opposé du nombre positif en générant le complément restreint (CR = Complément à 1) puis l'addition de la valeur 1 pour obtenir le complément à 2. Méthode Si X = 00111101, on peut écrire que X + CR(X) = 2<sup>8</sup>-1, après manipulation de formule, on trouve que le complément vrai (CV -> Complément à 2) = 2<sup>8</sup>-X
-    * Cela se corse : opération d'addition binaire avec un nombre négatif  * 56 + (-23) (le résultat affiché est +33)<br/>. Après avoir codé 56 -> (00111000), il s'agit de coder -23 en complément à 2. Compléter l'algorithme permettant d'obtenir le complément à 2 d'un nombre négatif.<br/>
+ .<br/>
+     * 
+## [LK] **<u>Activité 4  :</u> les entiers relatifs -> Justification du fait qu'un calculateur ne peut effectuer de soustraction <br/>
+- Le codage se fera sur  8 bits dont un bit de signe, algorithme prenant en compte la recherche de l'opposé du nombre positif en générant le complément restreint (CR = Complément à 1) puis l'addition de la valeur 1 pour obtenir le complément à 2. Méthode Si X = 00111101, on peut écrire que X + CR(X) = 2<sup>8</sup>-1, après manipulation de formule, on trouve que le complément vrai (CV -> Complément à 2) = 2<sup>8</sup>-X
+    * Cela se corse : opération d'addition binaire avec un nombre négatif  * 56 + (-23) (le résultat affiché est +33)<br/>. Après avoir codé 56 -> (00111000), il s'agit de coder -23 en complément à 2.
+
+- Compléter l'algorithme permettant d'obtenir le complément à 2 d'un nombre négatif.<br/>
     * Comment peut on faire pour détecter une erreur de signe ?<br/>
   * <i>Troisième temps : </i>Activité débranchée :  la multiplication binaire <br/>  
     * Le cas de la multiplication par 2 fait l'objet d'une petite recherche entre pairs sur l'exemple suivant 1011 * 1101 -> étude des décalages et des additions partielles. 
     * Etude d'un algorithme sur papier pour un multiplication sur 4 bits
 ***  
-## **<u>Activité 4  :</u> La base 16 et son application sur l'écriture des entiers** <br/>
+## **<u>Activité X  :</u> La base 16 et son application sur l'écriture des entiers** <br/>
   * Adaptation de l'algorithme de conversion (int('0x00A2',16), hex(34) en python). 
   * Codage des nombres en binaire -> table ASCII et étude du contenu d'un fichier texte en activité débranchée.<br/>
 ***
-## **<u>Activité 5 :</u> Les nombres décimaux : notion de précision** <br/>
+## **<u>Activité Y :</u> Les nombres décimaux : notion de précision** <br/>
   * <i>Premier temps:</i> Ecriture d'un nombre décimal en base 10 (par exemple 45,23)
   * <i>Second temps:</i> Adaptation au binaire (décalages vers la droite ou la gauche), compléter l'algorithme de conversion de la partie fractionnaire sur le notebook
   * <i>Troisième temps: </i> effectuer l'opération 0.3 + 0.4, que remarquez vous ? Justifier le résultat. Si le codage se fait sur 8 bits pour la partie entière et de 3 bits pour la partie fractionnaire, quelle précision a-t-on ?
 ***
-## **<u>Activité 6  :</u> Les nombres à virgule flottante** <br/>
+## **<u>Activité Z  :</u> Les nombres à virgule flottante** <br/>
   * Etude en groupe du document suivant : [formatage des nombres](https://www.iro.umontreal.ca/~monnier/1215/notes-floats.pdf)
   * Etude d'un nombre en simple précision à la norme IEEE 754 : constitution (signe, mantisse (partie entière sous-entendue), exposant -> pourquoi le décalage). Coder 15,235 en format simple précison<br/>
 ***
-## **<u>Activité 7 :</u> La numération babylonienne** <br/>
-  * Etude en groupe des documents suivants : 
-    * [le principe de la numération babylonnienne](http://culturemath.ens.fr/nodeimages/images/Compter.pdf) 
-    * [numération babylonnienne](https://www.dcode.fr/nombres-babyloniens)
-  * Travail de codage situé sur le notebook<br/>
+

@@ -2,8 +2,11 @@
 ***
 ## Lien au référentiel :
 - Représentation des données : valeurs et types de base
+    -
 - Représentation des données : types construits
-- 
+    -
+- Point historique quant à la numération
+- Langage et programmation 
 ***
 ## Situation pédagogique :
 

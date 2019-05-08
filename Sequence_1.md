@@ -12,9 +12,10 @@
 ***
 ## **<u>Activité 0 : Que sais-je en numération ? :</u>** 
  Avant la fin d'une séance de la séquence préalable, réalisation d'un état des lieu de ce que sait le groupe en terme de numération par un questionnement :
-- Sais-tu compter ?
-- Si oui expliques nous ?
-    > (notion d'algorithme)  
+- Savez-vous compter ?
+- Si oui, expliquez moi (comme si vous deviez le faire à un enfant qui ne le sait pas…)(notion d'algorithme) ?
+    > L'objectif est de se rappeler le système de numération décimal, son fonctionnement en position, et un peu de vocabulaire: chiffre, nombre, unité, rang, base, puissance… 
+- Connaissez-vous d'autres systèmes ? As-t'on toujours compté comme ça (en base 10) ?  
 ***
 ## **<u>Activité 1 : Recherche :</u>** recherche rapide sur Internet de **3** différents systèmes de numération de façon individuelle
 
